@@ -1,6 +1,6 @@
 {
   "name": "atp-world-tour-tennis-data",
-  "title": "ATP World Tour tennis data",
+  "title": "ATP Men's Tennis: Tournaments, Matches and Rankings",
   "resources": [
     {
       "path": "csv/1_tournaments/tournaments_1877-2017_UNINDEXED.csv",
@@ -6343,8 +6343,8 @@
       "description": "Biographical and physical overview data for ATP players, including name, nationality, birthdate, height, weight, handedness, and backhand type."
     }
   ],
-  "readme": "This dataset contains tennis data from the [ATP World Tour](http://www.atpworldtour.com/) website. The data is updated annually in October. Note that if the site layout is subsequently redesigned, then these scripts will no longer work.\n\nThe dataset has 53 CSV files:\n\n```bash\n├── 1_tournaments\n│   └── tournaments_1877-2017_UNINDEXED.csv\n├── 2_match_scores\n│   ├── match_scores_1877-1967_UNINDEXED.csv\n│   ├── match_scores_1968-1990_UNINDEXED.csv\n│   ├── match_scores_1991-2016_UNINDEXED.csv\n│   └── match_scores_2017_UNINDEXED.csv\n├── 3_match_stats\n│   ├── match_stats_1991-2016_UNINDEXED.csv\n│   └── match_stats_2017_UNINDEXED.csv\n├── 4_rankings\n│   ├── rankings_1973.csv\n│   ├── rankings_1974.csv\n│   ├── rankings_1975.csv\n│   ├── rankings_1976.csv\n│   ├── rankings_1977.csv\n│   ├── rankings_1978.csv\n│   ├── rankings_1979.csv\n│   ├── rankings_1980.csv\n│   ├── rankings_1981.csv\n│   ├── rankings_1982.csv\n│   ├── rankings_1983.csv\n│   ├── rankings_1984.csv\n│   ├── rankings_1985.csv\n│   ├── rankings_1986.csv\n│   ├── rankings_1987.csv\n│   ├── rankings_1988.csv\n│   ├── rankings_1989.csv\n│   ├── rankings_1990.csv\n│   ├── rankings_1991.csv\n│   ├── rankings_1992.csv\n│   ├── rankings_1993.csv\n│   ├── rankings_1994.csv\n│   ├── rankings_1995.csv\n│   ├── rankings_1996.csv\n│   ├── rankings_1997.csv\n│   ├── rankings_1998.csv\n│   ├── rankings_1999.csv\n│   ├── rankings_2000.csv\n│   ├── rankings_2001.csv\n│   ├── rankings_2002.csv\n│   ├── rankings_2003.csv\n│   ├── rankings_2004.csv\n│   ├── rankings_2005.csv\n│   ├── rankings_2006.csv\n│   ├── rankings_2007.csv\n│   ├── rankings_2008.csv\n│   ├── rankings_2009.csv\n│   ├── rankings_2010.csv\n│   ├── rankings_2011.csv\n│   ├── rankings_2012.csv\n│   ├── rankings_2013.csv\n│   ├── rankings_2014.csv\n│   ├── rankings_2015.csv\n│   ├── rankings_2016.csv\n│   └── rankings_2017.csv\n└── 5_players\n    └── player_overviews_UNINDEXED.csv\n```\n\n## Source\n\nOriginal source: https://github.com/serve-and-volley/atp-world-tour-tennis-data\nOur fork: https://github.com/anuveyatsu/atp-world-tour-tennis-data\n\n## License\n\n<a rel=\"license\" href=\"http://creativecommons.org/licenses/by/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by/4.0/88x31.png\" /></a><br />This work is licensed under a <a rel=\"license\" href=\"http://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 International License</a>.\n",
-  "description": "This dataset contains tennis data from the [ATP World Tour](http://www.atpworldtour.com/) website. The data is updated annually in October. The data contains ATP tournaments, match scores, match stats, rankings and players overview. The latest available data is for 2017.",
+  "readme": "Jimmy Connors won 111 singles titles, more than any other man in this record, with Roger Federer and Ivan Lendl next on 95 each by the end of 2017. Men's professional tennis from the ATP World Tour website: tournaments, match scores and statistics, weekly rankings and player profiles, 1877 to 2017. Source: the [ATP World Tour](http://www.atpworldtour.com/) website; the latest data is for 2017. Note that if the site layout is subsequently redesigned, then these scripts will no longer work.\n\nThe dataset has 53 CSV files:\n\n```bash\n├── 1_tournaments\n│   └── tournaments_1877-2017_UNINDEXED.csv\n├── 2_match_scores\n│   ├── match_scores_1877-1967_UNINDEXED.csv\n│   ├── match_scores_1968-1990_UNINDEXED.csv\n│   ├── match_scores_1991-2016_UNINDEXED.csv\n│   └── match_scores_2017_UNINDEXED.csv\n├── 3_match_stats\n│   ├── match_stats_1991-2016_UNINDEXED.csv\n│   └── match_stats_2017_UNINDEXED.csv\n├── 4_rankings\n│   ├── rankings_1973.csv\n│   ├── rankings_1974.csv\n│   ├── rankings_1975.csv\n│   ├── rankings_1976.csv\n│   ├── rankings_1977.csv\n│   ├── rankings_1978.csv\n│   ├── rankings_1979.csv\n│   ├── rankings_1980.csv\n│   ├── rankings_1981.csv\n│   ├── rankings_1982.csv\n│   ├── rankings_1983.csv\n│   ├── rankings_1984.csv\n│   ├── rankings_1985.csv\n│   ├── rankings_1986.csv\n│   ├── rankings_1987.csv\n│   ├── rankings_1988.csv\n│   ├── rankings_1989.csv\n│   ├── rankings_1990.csv\n│   ├── rankings_1991.csv\n│   ├── rankings_1992.csv\n│   ├── rankings_1993.csv\n│   ├── rankings_1994.csv\n│   ├── rankings_1995.csv\n│   ├── rankings_1996.csv\n│   ├── rankings_1997.csv\n│   ├── rankings_1998.csv\n│   ├── rankings_1999.csv\n│   ├── rankings_2000.csv\n│   ├── rankings_2001.csv\n│   ├── rankings_2002.csv\n│   ├── rankings_2003.csv\n│   ├── rankings_2004.csv\n│   ├── rankings_2005.csv\n│   ├── rankings_2006.csv\n│   ├── rankings_2007.csv\n│   ├── rankings_2008.csv\n│   ├── rankings_2009.csv\n│   ├── rankings_2010.csv\n│   ├── rankings_2011.csv\n│   ├── rankings_2012.csv\n│   ├── rankings_2013.csv\n│   ├── rankings_2014.csv\n│   ├── rankings_2015.csv\n│   ├── rankings_2016.csv\n│   └── rankings_2017.csv\n└── 5_players\n    └── player_overviews_UNINDEXED.csv\n```\n\n## Source\n\nOriginal source: https://github.com/serve-and-volley/atp-world-tour-tennis-data\nOur fork: https://github.com/anuveyatsu/atp-world-tour-tennis-data\n\n## License\n\n<a rel=\"license\" href=\"http://creativecommons.org/licenses/by/4.0/\"><img alt=\"Creative Commons License\" style=\"border-width:0\" src=\"https://i.creativecommons.org/l/by/4.0/88x31.png\" /></a><br />This work is licensed under a <a rel=\"license\" href=\"http://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 International License</a>.\n",
+  "description": "Jimmy Connors won 111 singles titles, more than any other man in this record, with Roger Federer and Ivan Lendl next on 95 each by the end of 2017. Men's professional tennis from the ATP World Tour website: tournaments, match scores and statistics, weekly rankings and player profiles, 1877 to 2017.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -6357,6 +6357,89 @@
       "name": "ATP World Tour tennis data",
       "path": "https://github.com/serve-and-volley/atp-world-tour-tennis-data",
       "title": "ATP World Tour tennis data"
+    }
+  ],
+  "views": [
+    {
+      "name": "most-singles-titles",
+      "title": "Jimmy Connors won more singles titles than anyone, ahead of Federer and Lendl",
+      "description": "Tournament singles titles per player in the ATP World Tour record, 1877 to 2017; top 10.",
+      "resources": [
+        "tournaments_1877-2017_unindexed"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": "isValid(datum.singles_winner_name) && datum.singles_winner_name !== ''"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "titles"
+              }
+            ],
+            "groupby": [
+              "singles_winner_name"
+            ]
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "titles",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 10"
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "y": {
+            "field": "singles_winner_name",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "field": "titles",
+            "type": "quantitative",
+            "axis": {
+              "title": "Singles titles",
+              "format": ",.0f"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "singles_winner_name",
+              "type": "nominal",
+              "title": "Player"
+            },
+            {
+              "field": "titles",
+              "type": "quantitative",
+              "title": "Singles titles",
+              "format": ",.0f"
+            }
+          ]
+        }
+      }
     }
   ]
 }
