@@ -6343,7 +6343,7 @@
       "description": "Biographical and physical overview data for ATP players, including name, nationality, birthdate, height, weight, handedness, and backhand type."
     }
   ],
-  "description": "Jimmy Connors won more singles titles than any other man in the professional era, 109 by the ATP's official count, ahead of Roger Federer and Ivan Lendl. Men's professional tennis from the ATP World Tour website: tournaments, match scores and statistics, weekly rankings and player profiles, 1877 to 2017.",
+  "description": "Jimmy Connors won more singles titles than any other man in the professional era, 109 by the ATP's official count. Roger Federer won 103, and Novak Djokovic had 102 by October 2026. Men's professional tennis from the ATP World Tour website: tournaments, match scores and statistics, weekly rankings and player profiles, 1877 to 2017.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -6361,7 +6361,7 @@
   "views": [
     {
       "name": "most-singles-titles",
-      "title": "Jimmy Connors won more singles titles than anyone, ahead of Federer and Lendl",
+      "title": "Up to 2017, Jimmy Connors had won the most singles titles, ahead of Federer and Lendl",
       "description": "Singles titles per player in the ATP website record, 1877 to 2017; top 10. A few events the ATP does not count as titles are included, so totals can be one or two above the official ones.",
       "resources": [
         "tournaments_1877-2017_unindexed"
