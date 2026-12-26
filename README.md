@@ -1,6 +1,8 @@
 <a className="gh-badge" href="https://datahub.io/core/atp-world-tour-tennis-data"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Jimmy Connors won 111 singles titles, more than any other man in this record, with Roger Federer and Ivan Lendl next on 95 each by the end of 2017. Men's professional tennis from the ATP World Tour website: tournaments, match scores and statistics, weekly rankings and player profiles, 1877 to 2017. Source: the [ATP World Tour](http://www.atpworldtour.com/) website, scraped by serve-and-volley; the latest data is for 2017.
+Jimmy Connors won more singles titles than any other man in the professional era, 109 by the ATP's official count, ahead of Roger Federer and Ivan Lendl. Men's professional tennis from the ATP World Tour website: tournaments, match scores and statistics, weekly rankings and player profiles, 1877 to 2017. Source: the [ATP World Tour](http://www.atpworldtour.com/) website, scraped by serve-and-volley; the latest data is for 2017.
+
+The files list a few events the ATP does not count as singles titles, such as the World Team Cup, which is a team event. Adding up winners therefore gives Connors 111, Lendl 95 and Federer 95 by the end of 2017, against official totals of 109, 94 and 95. The team that collected the data has since published [a revised version up to 2022](https://github.com/serve-and-volley/atp-world-tour-tennis-data), which changes the winner of about 20 of the 4,100 tournaments here.
 
 The dataset has 53 CSV files:
 
