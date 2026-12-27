@@ -188,7 +188,7 @@
           ""
         ]
       },
-      "description": "ATP tournament results from 1877 to 2017, including tournament metadata, draw sizes, surface, location, prize money, and singles and doubles winners."
+      "description": "ATP tournament results from 1877 to 2017 (only the Grand Slams before 1968), including tournament metadata, draw sizes, surface, location, prize money, and singles and doubles winners."
     },
     {
       "path": "csv/2_match_scores/match_scores_1877-1967_UNINDEXED.csv",
@@ -352,7 +352,7 @@
           ""
         ]
       },
-      "description": "ATP singles match scores from 1877 to 1967, including round, player identifiers, score breakdown by sets, games, and tiebreaks."
+      "description": "Grand Slam singles match scores from 1877 to 1967, including round, player identifiers, score breakdown by sets, games, and tiebreaks."
     },
     {
       "path": "csv/2_match_scores/match_scores_1968-1990_UNINDEXED.csv",
@@ -881,7 +881,7 @@
             "name": "match_time",
             "type": "time",
             "format": "default",
-            "description": "Clock time of day when the match was played (HH:MM:SS)."
+            "description": "Length of the match (HH:MM:SS), the same as match_duration; not the time of day."
           },
           {
             "name": "match_duration",
@@ -905,7 +905,7 @@
             "name": "winner_first_serves_in",
             "type": "integer",
             "format": "default",
-            "description": "Number of first serves in play by the winner."
+            "description": "Number of first serves in play by the winner. In about 3,500 matches from 1991 to 1998, 0 means not recorded."
           },
           {
             "name": "winner_first_serves_total",
@@ -1219,7 +1219,7 @@
             "name": "match_time",
             "type": "time",
             "format": "default",
-            "description": "Clock time of day when the match was played (HH:MM:SS)."
+            "description": "Length of the match (HH:MM:SS), the same as match_duration; not the time of day."
           },
           {
             "name": "match_duration",
@@ -1243,7 +1243,7 @@
             "name": "winner_first_serves_in",
             "type": "integer",
             "format": "default",
-            "description": "Number of first serves in play by the winner."
+            "description": "Number of first serves in play by the winner. In about 3,500 matches from 1991 to 1998, 0 means not recorded."
           },
           {
             "name": "winner_first_serves_total",
@@ -1593,7 +1593,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -1624,7 +1624,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1973."
+      "description": "ATP singles world rankings on 7 dates in 1973."
     },
     {
       "path": "csv/4_rankings/rankings_1974.csv",
@@ -1697,7 +1697,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -1728,7 +1728,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1974."
+      "description": "ATP singles world rankings on 10 dates in 1974."
     },
     {
       "path": "csv/4_rankings/rankings_1975.csv",
@@ -1801,7 +1801,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -1832,7 +1832,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1975."
+      "description": "ATP singles world rankings on 8 dates in 1975; many of the lists are incomplete."
     },
     {
       "path": "csv/4_rankings/rankings_1976.csv",
@@ -1905,7 +1905,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -1936,7 +1936,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1976."
+      "description": "ATP singles world rankings on 9 dates in 1976; many of the lists are incomplete."
     },
     {
       "path": "csv/4_rankings/rankings_1977.csv",
@@ -2009,7 +2009,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -2040,7 +2040,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1977."
+      "description": "ATP singles world rankings on 7 dates in 1977; many of the lists are incomplete."
     },
     {
       "path": "csv/4_rankings/rankings_1978.csv",
@@ -2113,7 +2113,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -2144,7 +2144,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1978."
+      "description": "ATP singles world rankings on 8 dates in 1978; many of the lists are incomplete."
     },
     {
       "path": "csv/4_rankings/rankings_1979.csv",
@@ -2217,7 +2217,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -2248,7 +2248,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1979."
+      "description": "ATP singles world rankings on 11 dates in 1979; many of the lists are incomplete."
     },
     {
       "path": "csv/4_rankings/rankings_1980.csv",
@@ -2321,7 +2321,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -2352,7 +2352,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1980."
+      "description": "ATP singles world rankings on 15 dates in 1980; many of the lists are incomplete."
     },
     {
       "path": "csv/4_rankings/rankings_1981.csv",
@@ -2425,7 +2425,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -2456,7 +2456,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1981."
+      "description": "ATP singles world rankings on 12 dates in 1981; many of the lists are incomplete."
     },
     {
       "path": "csv/4_rankings/rankings_1982.csv",
@@ -2529,7 +2529,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -2560,7 +2560,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1982."
+      "description": "ATP singles world rankings on 17 dates in 1982; many of the lists are incomplete."
     },
     {
       "path": "csv/4_rankings/rankings_1983.csv",
@@ -2633,7 +2633,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -2664,7 +2664,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1983."
+      "description": "ATP singles world rankings on 25 dates in 1983; many of the lists are incomplete."
     },
     {
       "path": "csv/4_rankings/rankings_1984.csv",
@@ -2737,7 +2737,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -2768,7 +2768,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 1984."
+      "description": "ATP singles world rankings on 36 dates in 1984; many of the lists are incomplete."
     },
     {
       "path": "csv/4_rankings/rankings_1985.csv",
@@ -2841,7 +2841,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -2945,7 +2945,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -3049,7 +3049,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -3153,7 +3153,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -3257,7 +3257,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -3361,7 +3361,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -3465,7 +3465,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -3569,7 +3569,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -3673,7 +3673,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -3777,7 +3777,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -3881,7 +3881,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -3985,7 +3985,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -4089,7 +4089,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -4193,7 +4193,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -4297,7 +4297,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -4401,7 +4401,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -4505,7 +4505,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -4609,7 +4609,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -4713,7 +4713,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -4817,7 +4817,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -4921,7 +4921,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -5025,7 +5025,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -5129,7 +5129,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -5233,7 +5233,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -5337,7 +5337,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -5441,7 +5441,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -5545,7 +5545,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -5649,7 +5649,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -5753,7 +5753,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -5857,7 +5857,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -5961,7 +5961,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -6065,7 +6065,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -6169,7 +6169,7 @@
             "name": "ranking_points",
             "type": "integer",
             "format": "default",
-            "description": "ATP ranking points total."
+            "description": "ATP ranking points total. 0 before 1996, and often from 1996 to 1998, means not recorded."
           },
           {
             "name": "tourneys_played",
@@ -6200,7 +6200,7 @@
           ""
         ]
       },
-      "description": "ATP singles world rankings for all weeks in 2017."
+      "description": "ATP singles world rankings by week in 2017, to 20 November."
     },
     {
       "path": "csv/5_players/player_overviews_UNINDEXED.csv",
@@ -6343,7 +6343,7 @@
       "description": "Biographical and physical overview data for ATP players, including name, nationality, birthdate, height, weight, handedness, and backhand type."
     }
   ],
-  "description": "Jimmy Connors won more singles titles than any other man in the professional era, 109 by the ATP's official count. Roger Federer won 103, and Novak Djokovic had 102 by October 2026. Men's professional tennis from the ATP World Tour website: tournaments, match scores and statistics, weekly rankings and player profiles, 1877 to 2017.",
+  "description": "Jimmy Connors won more singles titles than any other man in the professional era, 109 by the ATP's official count. Roger Federer won 103, and Novak Djokovic had 102 by October 2026. Men's professional tennis from the ATP World Tour website: tournaments, match scores and statistics, weekly rankings and player profiles. Results start in 1877, with only the Grand Slams before 1968; rankings start in 1973 and match statistics in 1991. All end in November 2017.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
