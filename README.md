@@ -10,7 +10,7 @@ What the files cover:
 - **2017** stops in November, after the ATP Finals.
 - **Rankings** start in August 1973. Until 1984 there are only some dates in each year (7 in 1973, 36 in 1984), and many of those lists are incomplete, some with a single player. From 1985 each list has about 1,000 players or more, apart from one short list in 1997.
 - **Ranking points** of 0 mean "not recorded" before 1996, and often from 1996 to 1998.
-- **Match statistics** start in 1991. From 1991 to 1998, about 3,500 matches show 0 for the winner's first serves in, which also means "not recorded": use `winner_first_serve_points_total`, which is the same number in the other matches.
+- **Match statistics** start in 1991. From 1991 to 1998, about 3,500 matches show 0 for the winner's first serves in, which also means "not recorded": use `winner_first_serve_points_total`, which is the same number in the other matches. About 790 matches from 2009 to 2016, nearly all in Wimbledon qualifying, show 0 for every statistic: those were not recorded either.
 
 The dataset has 53 CSV files:
 
